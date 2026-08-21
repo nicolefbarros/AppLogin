@@ -15,7 +15,7 @@
         android:layout_gravity="center_horizontal"
         android:layout_margin="30dp"
         android:scaleType="centerCrop"
-        android:src="#2c2c2c"
+        android:src="#2c2c2c" />
 
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
@@ -29,12 +29,17 @@
             android:layout_height="wrap_content"
             android:inputType="textEmailAddress"
             android:maxLength="50">
+
+        </com.google.android.material.textfield.TextInputEditText>
+
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.button.MaterialButton
         style="@style/Widget.MaterialComponents.Button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Cadastrar Usuário" />
+        android:text="Cadastrar Usuário">
+
+    </com.google.android.material.button.MaterialButton>
 
 </LinearLayout>

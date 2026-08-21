@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">MyApp</string>
+    <array name="dados">
+        <item>Thifany</item>
+        <item>Nicole</item>
+        <item>Gabrriel</item>
+        <item>Natalie</item>
+        <item>Fabiana</item>
+    </array>
 </resources>
